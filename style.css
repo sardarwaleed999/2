@@ -1,0 +1,186 @@
+*{
+    font-family: 'roboto','sans-serif';
+   ;
+}
+p{
+    font-size: x-large;
+}
+
+
+.main {
+    display: flex;
+    width: 100%;    
+}
+.left{
+    margin: auto;
+}
+
+.logo{
+    width: 60%;
+    padding: 10px;
+    margin: auto;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+  
+}
+
+.left h1{
+    text-align: center;
+}
+
+.left h2{
+    text-align: center;
+}
+
+.appply img{
+    
+     
+      justify-content: center;
+      align-items: center;
+      width: 250px;
+     
+}
+.appply{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.play{
+    margin-left: 8px;
+}
+
+.right {
+    width: 49%;
+   margin-left: auto;   
+}
+
+.top{ 
+    display: flex;
+  width: 550px;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  margin: auto;
+}
+/**/
+
+
+.main1{
+    display: flex;
+    width: 100%;
+   
+}
+
+.right1{
+    margin:auto ;
+    width: 49%;
+}
+.right1{
+    text-align: center;
+    line-height: 5px;
+}
+.right1 h1{
+    text-align: center;
+    line-height: 5px;
+}
+
+
+.sec{
+    width:650px;
+     margin:auto ;
+    
+}
+.thee{
+    margin:auto ;
+    padding:40px;
+    width: 550px;
+    
+
+}
+.left1 {
+    text-align: center;
+    line-height: 5px;
+}
+.left1{
+    margin:auto ;
+    width: 49%;
+}
+
+.left h1{
+    text-align: center;
+    line-height: 5px;
+}
+/**/
+.main3{
+    display: flex;
+    width: 100%;
+}
+.left3{
+    display: flex;
+    margin: auto;
+    width: 500%;
+
+}
+
+.for{
+    margin: auto;
+    width: 600px;
+}
+
+.vec{
+    margin: top 200px; ;
+    width: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right3{
+    
+    margin: auto;
+    width: 500%;
+}
+
+.right33{
+    text-align: center;
+     margin:auto ;
+    line-height: 6px;
+    width: 49%;
+}
+
+.main4 {
+    display: flex;
+    width: 100%;   
+    align-items: center;
+    justify-content: center; 
+    text-align: center;
+   
+}
+.store1{
+    
+     
+      justify-content: center;
+      align-items: center;
+      width: 250px;
+        
+     
+}
+.store2{
+    
+     
+      justify-content: center;
+      align-items: center;
+      width: 250px;
+      
+     
+}
+.pre{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.main4 a{
+     text-decoration: none;
+}
+
+
